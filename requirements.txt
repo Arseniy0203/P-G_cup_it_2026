@@ -1,0 +1,8 @@
+pandas
+urlib
+re
+matplotlib
+seaborn
+numpy
+plotly
+sklearn
